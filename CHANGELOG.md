@@ -1,29 +1,28 @@
-# 📝 Changelog V1.3:
+# 📝 Changelog V1.4:
 
--  📱 **New "This Device" feature!** Choose from 4 profiles to override the phone's system performance, ranging from ***Efficient*** to ***Extreme.***
+## Auto Deep Sleep (New feature):
 
--  📴  **New "Screen Off" feature!** Choose from **3 new presets** when your phone is idling: ***Deep Sleep***, ***Light Sleep*** and ***Active Sleep!***
+- **Deep Sleep can now be automatically activated if the screen has been off for a certain time.**
+- **The delay can be adjusted from 5 minutes to 4 hours with a default of 60 minutes.**
 
-- **Supports all 118 CPUs!**
+## UI changes and optimizations (Biggest yet!)
 
-# Major changes:
+- **The core UI has been reworked from the ground up to improve scrolling, animations, gesture interactions, app load times, rendering cost, optimizations and much more!**
+- **New navigation bar look for both skins!**
+- **New card opening animations for both skins!**
+- **New recents menu for both skins!**
+- **Implemented better keyboards for precise slider configuration.**
+- **New "Advanced textures" setting for miuix.**
+- **New, improved and optimized interactive bubbles for both skins!**
+- **New morphe reveal animation for changing themes!**
+- **Visual effects now run in a background worker for smoother rendering.**
 
-- 🎨 **Biggest UI rework yet!**
+and much more...
 
-Moved the position of the ***Recents*** button to sit next to ***Sorting***, improved ***glassy blur on Miuix*** and added satisfying **liquid glass animations** across the entire UI!
+## 🤏 Small changes:
 
-- ⚡ Reduced the rendering cost of **Interactive bubble animations** and **Miuix.**
-
-- 🛠️ Reworked and added **new cool animations** across ***miuix and m3e!***
-
-- ✨ **Reworked scrolling animations to be smoother.**
-
-- ▶️ Added a **"Launch App"** and **"Create Home screen shortcut"** buttons.
-
-- 📂 **Improved in-app ***logging features!*****
-
-# 🪲 Bug Fixes:
-
-- Fixed 60 configurations not using ***cpu_margin=1.0*** for **Extreme Mode**
-
-- **Fixed UI interaction bugs.**
+- **Layout fixes for the status area, headers and navigation bar.**
+- **Re-written entire text chunks to be more accurate:**
+  - (Screen off -> Standby) and more
+- **The sorting option now uses a dropdown menu.**
+- **The exit delay slider now goes up to 10 seconds instead of 60.**
