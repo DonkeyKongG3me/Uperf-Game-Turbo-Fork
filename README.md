@@ -4,7 +4,7 @@
 
 # Uperf Game Turbo
 
-**A per-app performance module that supports 118 CPUs with 4 customizable profiles ranging from Efficient to Extreme.**
+**Per-app performance module that supports 118 CPUs with 4 customizable profiles ranging from Efficient to Extreme.**
 
 [![Release](https://img.shields.io/github/v/release/DonkeyKongG3me/Uperf-Game-Turbo-Fork?style=flat-square)](https://github.com/DonkeyKongG3me/Uperf-Game-Turbo-Fork/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/DonkeyKongG3me/Uperf-Game-Turbo-Fork/total?style=flat-square)](https://github.com/DonkeyKongG3me/Uperf-Game-Turbo-Fork/releases)
