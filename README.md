@@ -4,7 +4,7 @@
 
 # Uperf Game Turbo
 
-**Brand new performance module for Android supporting 118 CPUs, with 4 customizable profiles for every app.**
+**A per-app performance module that supports 118 CPUs with 4 customizable profiles ranging from Efficient to Extreme.**
 
 [![Release](https://img.shields.io/github/v/release/DonkeyKongG3me/Uperf-Game-Turbo-Fork?style=flat-square)](https://github.com/DonkeyKongG3me/Uperf-Game-Turbo-Fork/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/DonkeyKongG3me/Uperf-Game-Turbo-Fork/total?style=flat-square)](https://github.com/DonkeyKongG3me/Uperf-Game-Turbo-Fork/releases)
@@ -15,53 +15,49 @@
 
 ## Overview:
 
- **Uperf Game Turbo** is a **revolutionary Magisk/APatch/KernelSU module** that offers **4 performance profiles that apply in select apps or your entire device**. It can dramatically improve the **speed and responsiveness of your device**, or improve the **battery life** if you decide to use efficient presets.
+ **Uperf Game Turbo** is an actively maintained **Magisk module** that offers **4 performance profiles tuned for your CPU** that apply on your **selected apps.** It can improve the **speed, responsiveness**, and the **battery life** of your device.
  
- ## 💬 QNA:
+ Additionally, the module offers **3 special profiles** for device idling which can save a lot of standby battery. A **Deep Sleep** profile can be configured to automatically turn on when the device hasn't been used for a certain time to save battery.
+ 
+ You can also find miscellaneous features like **Spoof battery temperature**, **Faster charging**, **Touch response boosting**, **Battery aging bypass**, **Disable thermals** and more.
+ 
+ ## QNA:
 
- ### Q: Why do I need yet another performance module?
+ ### Q: Why do I need this performance module?
  
-- **A: Good question.** This module is designed to activate its profiles **only for apps you choose.** This means that you don't have to remove it after one use like other performance modules, as stock performance returns as soon as you leave a boosted app.
- 
+- **A:** If can be used to help **tailor the performance for your apps better** so you make the most out of your device.
+ Since it runs per-app, **you don't need to worry about wasted battery life like other modules.**
+
+
+
  ### Q: Is my device supported?
  
-- **A: Most likely.** The module uses the original **Uperf-Game-Turbo's 118 CPU configs** (***with a little tweaks from my end***), so there's a chance that your device is supported.
+- **A: You can find out by taking a look at the full supported CPU list here:** https://pastebin.com/YdXKdBuk
 
-- **See the full supported CPU list here:** https://pastebin.com/YdXKdBuk
-
----
+  ***Tip: Even if your processor isn't listed, the installation script can choose a CPU preset similar to yours if applicable!***
+  
+  
  
- ### Good to know:
- 
-- The installation script automatically detects if your device is supported. Sometimes, an **incorrect profile can be assigned to your device.** **Check what config was applied before rebooting!**
- 
- ### Is it open source?
+ ### Is the project open source?
  
 - Yes, **the entire module is open source.** You can freely download ***any release you want*** and check the contents inside. Note that **some files originate from the original uperf module,** which **may not be fully open source!**
 
 ---
 
-### 🎯 Features:
+## CPU Profiles:
 
-- **Performance profiles** that each app can use based on your choice.
+**For boosted apps / entire device:**
 
-- **Apply performance profiles** to the **entire device** or while your screen is off. (***V1.3+ required***)
+**- Efficient (Capped at 0.7W)
+- Balanced (Capped at 2W)
+- Rapid (No power cap)
+- Extreme (No power cap)**
 
-- **4 performance profiles** ranging from ***Efficient*** to ***Extreme***
+**For standby:**
 
-- 3 special **Screen Off profiles.**
-
-- **Disable CPU throttling**, **spoof battery temperature**, **increase touch response** in boosted apps and **more** (***V1.1+ required***)
-
-- Toggle to **disable & enable** the module in the UI (***No reboot required***)
-
-- Sliders to change **how often** the module scans for **boosted apps**
-
-- **2 UI styles** to pick from - **Miuix** and **M3E**
-
-- **Gather useful logs** directly from the app that can be used for debugging
-
-- ***and much more :)***
+**- Deep Sleep (For overnight idle)
+- Light Sleep (For everyday use)
+- Active Sleep (For active background apps)**
 
 ---
 
@@ -78,13 +74,16 @@ You need to install [WebUI X](https://github.com/MMRLApp/WebUI-X-Portable/releas
 <br>
 <p align="center">
   <img src="assets/miuix-1-home.jpg" alt="Homepage" height="320" /> &nbsp;
-  <img src="assets/miuix-2-boosted.jpg" alt="App boost" height="320" />
+  <img src="assets/miuix-2-standby.jpg" alt="Standby" height="320" />
   <br><br>
-  <img src="assets/miuix-3-app-profile.jpg" alt="Boost profiles" height="320" /> &nbsp;
-  <img src="assets/miuix-4-settings-appearance.jpg" alt="Appearance" height="320" />
+  <img src="assets/miuix-3-app-profile.jpg" alt="App profile" height="320" /> &nbsp;
+  <img src="assets/miuix-4-app-profile-scrolled.jpg" alt="Boost profiles" height="320" />
   <br><br>
-  <img src="assets/miuix-5-settings-options.jpg" alt="Settings" height="320" /> &nbsp;
-  <img src="assets/miuix-6-settings-info.jpg" alt="Information" height="320" />
+  <img src="assets/miuix-5-settings-appearance.jpg" alt="Appearance" height="320" /> &nbsp;
+  <img src="assets/miuix-6-settings-options.jpg" alt="Settings" height="320" />
+  <br><br>
+  <img src="assets/miuix-7-settings-options-2.jpg" alt="Settings" height="320" /> &nbsp;
+  <img src="assets/miuix-8-settings-info.jpg" alt="Information" height="320" />
 </p>
 </details>
 
@@ -94,26 +93,18 @@ You need to install [WebUI X](https://github.com/MMRLApp/WebUI-X-Portable/releas
 <br>
 <p align="center">
   <img src="assets/m3e-1-home.jpg" alt="Homepage" height="320" /> &nbsp;
-  <img src="assets/m3e-2-boosted.jpg" alt="App boost" height="320" />
+  <img src="assets/m3e-2-app-profile.jpg" alt="App profile" height="320" />
   <br><br>
-  <img src="assets/m3e-3-app-profile.jpg" alt="Boost profiles" height="320" /> &nbsp;
-  <img src="assets/m3e-4-settings-appearance.jpg" alt="Appearance" height="320" />
+  <img src="assets/m3e-3-app-profile-scrolled.jpg" alt="Boost profiles" height="320" /> &nbsp;
+  <img src="assets/m3e-4-standby.jpg" alt="Standby" height="320" />
   <br><br>
-  <img src="assets/m3e-5-settings-options.jpg" alt="Settings" height="320" /> &nbsp;
-  <img src="assets/m3e-6-settings-info.jpg" alt="Information" height="320" />
+  <img src="assets/m3e-5-settings-appearance.jpg" alt="Appearance" height="320" /> &nbsp;
+  <img src="assets/m3e-6-settings-options.jpg" alt="Settings" height="320" />
+  <br><br>
+  <img src="assets/m3e-7-settings-options-2.jpg" alt="Settings" height="320" /> &nbsp;
+  <img src="assets/m3e-8-settings-info.jpg" alt="Information" height="320" />
 </p>
 </details>
-
----
-
-### Performance overview
-
-| Profile | Behavior |
-| --- | --- |
-| Efficient | Power saving profile that limits the CPU to 0.7W and ramp-up speed to 0.9ms. |
-| Balanced | Balanced profile that limits the CPU to 2W and ramp-up speed to 0.2ms. |
-| Rapid | Rapid profile that doesn't limit the CPU and ramp-up speed. |
-| Extreme | Extreme profile that always runs the CPU and memory at 100% with no ramp delay. |
 
 ---
 
@@ -126,6 +117,6 @@ You need to install [WebUI X](https://github.com/MMRLApp/WebUI-X-Portable/releas
 5. Choose the apps you want to boost.
 6. Done!
 
-## ⚖️ Licenses:
+### Licenses:
 
 Distributed under the same license as the upstream projects. See [LICENSE](LICENSE) and the notices in the Credits section.
