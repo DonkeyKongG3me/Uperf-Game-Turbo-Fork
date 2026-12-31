@@ -48,16 +48,16 @@
 
 **For boosted apps / entire device:**
 
-**- Efficient (Capped at 0.7W)
+- Efficient (Capped at 0.7W)
 - Balanced (Capped at 2W)
 - Rapid (No power cap)
-- Extreme (No power cap)**
+- Extreme (No power cap)
 
 **For standby:**
 
-**- Deep Sleep (For overnight idle)
+- Deep Sleep (For overnight idle)
 - Light Sleep (For everyday use)
-- Active Sleep (For active background apps)**
+- Active Sleep (For active background apps)
 
 ---
 
