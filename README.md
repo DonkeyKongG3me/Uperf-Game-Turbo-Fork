@@ -29,13 +29,13 @@
 
  - This module is meant to help you **tailor your device's performance for your apps better** so you can make the most out of your device.
  
- - Since it runs individually per-app, **you do not need to worry about wasted battery life lie other modules.**
+ - Since it runs individually per-app, **you do not need to worry about wasted battery life like other modules.**
 
 
 
  ### Q: Is my device supported?
  
-- **A: You can find out by taking a look at the full supported CPU list here:** https://pastebin.com/YdXKdBuk
+- **A:** You can find out by taking a look at the **full supported CPU list here:** https://pastebin.com/YdXKdBuk
 
   ***Tip: Even if your processor isn't listed, the installation script can choose a CPU preset similar to yours if applicable!***
   
@@ -43,7 +43,7 @@
  
  ### Is the project open source?
  
-- Yes, **the entire module is open source.** You can freely download ***any release you want*** and check the contents inside. Note that **some files originate from the original uperf module,** which **may not be fully open source!**
+- **A:** Yes, **the entire module is open source.** You can freely download ***any release you want*** and check the contents inside. Note that **some files originate from the original uperf module,** which **may not be fully open source!**
 
 ---
 
@@ -66,7 +66,7 @@
 
 ### ❗ Magisk dependency
 
-You need to install [WebUI X](https://github.com/MMRLApp/WebUI-X-Portable/releases) (recommended) or [KSU WebUI Standalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) to use this module. This is only required for Magisk.
+ You need to install [WebUI X](https://github.com/MMRLApp/WebUI-X-Portable/releases) (recommended) or [KSU WebUI Standalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) to use this module. This is only required for Magisk.
 
 ---
 
