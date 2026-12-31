@@ -13,7 +13,7 @@
 
 </div>
 
-##  Overview:
+### Overview:
 
  **- Uperf Game Turbo** is an actively maintained **Magisk module** that offers **4 performance profiles tuned for your CPU** that apply on your **selected apps.** It can improve the **speed, responsiveness**, and the **battery life** of your device.
  
@@ -25,7 +25,7 @@
 
  ### Q: Why do I need a performance module?
  
- ## A: Performance modules only exist to increase the overall device performance at the cost of battery life.
+- **A:** Performance modules only exist to increase the overall device performance at the cost of battery life.
 
  - This module is meant to help you **tailor your device's performance for your apps better** so you can make the most out of your device.
  
@@ -35,7 +35,7 @@
 
  ### Q: Is my device supported?
  
- ## A: You can find out by taking a look at the **full supported CPU list here:** https://pastebin.com/YdXKdBuk
+- **A: You can find out by taking a look at the full supported CPU list here:** https://pastebin.com/YdXKdBuk
 
   ***Tip: Even if your processor isn't listed, the installation script can choose a CPU preset similar to yours if applicable!***
   
@@ -43,7 +43,7 @@
  
  ### Is the project open source?
  
- ## A: Yes, **the entire module is open source.** You can freely download ***any release you want*** and check the contents inside. Note that **some files originate from the original uperf module,** which **may not be fully open source!**
+- Yes, **the entire module is open source.** You can freely download ***any release you want*** and check the contents inside. Note that **some files originate from the original uperf module,** which **may not be fully open source!**
 
 ---
 
@@ -70,7 +70,7 @@ You need to install [WebUI X](https://github.com/MMRLApp/WebUI-X-Portable/releas
 
 ---
 
-### Screenshots:
+### ✨ Screenshots:
 
 <details>
 <summary><b>Tap to view MIUIx screenshots</b></summary>
