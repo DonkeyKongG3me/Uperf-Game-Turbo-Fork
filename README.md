@@ -17,16 +17,19 @@
 
  **Uperf Game Turbo** is an actively maintained **Magisk module** that offers **4 performance profiles tuned for your CPU** that apply on your **selected apps.** It can improve the **speed, responsiveness**, and the **battery life** of your device.
  
- Additionally, the module offers **3 special profiles** for device idling which can save a lot of standby battery. A **Deep Sleep** profile can be configured to automatically turn on when the device hasn't been used for a certain time to save battery.
+ 👉 Additionally, the module offers **3 special profiles** for device idling which can save a lot of standby battery. The **Deep Sleep** profile can automatically turn on when the device hasn't been active for a certain time.
  
- You can also find miscellaneous features like **Spoof battery temperature**, **Faster charging**, **Touch response boosting**, **Battery aging bypass**, **Disable thermals** and more.
+ ⚙️ You can also find miscellaneous features like **Spoof battery temperature**, **Faster charging**, **Touch response boosting**, **Battery aging bypass**, **Disable thermals** and more.
  
  ## QNA:
 
- ### Q: Why do I need this performance module?
+ ### Q: Why do I need a performance module?
  
-- **A:** If can be used to help **tailor the performance for your apps better** so you make the most out of your device.
- Since it runs per-app, **you don't need to worry about wasted battery life like other modules.**
+- **A:** Performance modules only exist to increase the overall device performance at the cost of battery life.
+
+ - This module is meant to help you **tailor your device's performance for your apps better** so you can make the most out of your device.
+ 
+ - Since it runs individually per-app, **you do not need to worry about wasted battery life lie other modules.**
 
 
 
