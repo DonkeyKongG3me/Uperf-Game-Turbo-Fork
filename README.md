@@ -4,7 +4,7 @@
 
 # Uperf Game Turbo
 
-**Per-app performance module that supports 118 CPUs with 4 customizable profiles ranging from Efficient to Extreme.**
+**Magisk module that supports 118 ARM64 CPUs with 4 performance profiles and 3 standby profiles**
 
 [![Release](https://img.shields.io/github/v/release/DonkeyKongG3me/Uperf-Game-Turbo-Fork?style=flat-square)](https://github.com/DonkeyKongG3me/Uperf-Game-Turbo-Fork/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/DonkeyKongG3me/Uperf-Game-Turbo-Fork/total?style=flat-square)](https://github.com/DonkeyKongG3me/Uperf-Game-Turbo-Fork/releases)
@@ -15,9 +15,9 @@
 
 ### Overview:
 
- **- Uperf Game Turbo** is an actively maintained **Magisk module** that offers **4 performance profiles tuned for your CPU** that apply on your **selected apps.** It can improve the **speed, responsiveness**, and the **battery life** of your device.
+ **- Uperf Game Turbo** is a **Magisk module** that has **4 performance profiles tuned for your CPU** that apply on your **selected apps.** It can improve the **speed, responsiveness**, and the **battery life** of your device.
  
- - Additionally, the module offers **3 special profiles** for device idling which can save a lot of standby battery. The **Deep Sleep** profile can automatically turn on when the device hasn't been active for a certain time.
+ - The module offers **3 standby profiles** that activate when your screen is off, which can save a lot of standby battery.
  
  - You can also find miscellaneous features like **Spoof battery temperature**, **Faster charging**, **Touch response boosting**, **Battery aging bypass**, **Disable thermals** and more.
  
@@ -29,7 +29,7 @@
 
  - This module is meant to help you **tailor your device's performance for your apps better** so you can make the most out of your device.
  
- - Since it runs individually per-app, **you do not need to worry about wasted battery life like other modules.**
+ - Since it runs individually in selected apps,**you do not need to worry about worse battery life outside those apps.**
 
 
 
