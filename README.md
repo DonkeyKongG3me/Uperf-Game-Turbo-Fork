@@ -70,7 +70,7 @@
 
 ---
 
-### ✨ Screenshots:
+### Screenshots:
 
 <details>
 <summary><b>Tap to view MIUIx screenshots</b></summary>
